@@ -184,24 +184,33 @@
         <section id="work">
             <div class="section-head">
                 <p class="eyebrow">Example work</p>
-                <h2>Backend projects built by our founder.</h2>
-                <p>These are Majid Ali's own public projects, not client work.</p>
+                <h2>Backend and DevOps projects by our founder.</h2>
+                <p>These are Majid Ali's own public projects, not client work. Each case study explains the main decisions.</p>
             </div>
-            <div class="grid">
-                <a class="card" href="https://fake-user-api-crud.vercel.app/" target="_blank" rel="noopener">
-                    <p class="card-kicker">REST API</p>
-                    <h3>Fake User API</h3>
-                    <p>A free API for front-end developers, with 100 users, full CRUD, JWT sign-in, roles, rate limits, and an OpenAPI spec.</p>
-                </a>
-                <a class="card" href="https://github.com/Majid-Ali-Watto/fastapi-scalable-app" target="_blank" rel="noopener">
-                    <p class="card-kicker">Starter project</p>
-                    <h3>FastAPI scalable app</h3>
-                    <p>A modular example with async SQLAlchemy, PostgreSQL, Redis caching, migrations, metrics, and searchable logs.</p>
-                </a>
-                <a class="card" href="https://dockcrate.vercel.app/" target="_blank" rel="noopener">
+            <div class="grid grid-two">
+                <a class="card" href="/case-studies/dockcrate">
                     <p class="card-kicker">Developer tool</p>
                     <h3>Dockcrate</h3>
                     <p>Generates a Dockerfile, Compose file, CI/CD pipeline, and deployment config for a new project.</p>
+                    <span class="card-more">Read the case study</span>
+                </a>
+                <a class="card" href="/case-studies/docker-control-panel">
+                    <p class="card-kicker">Linux desktop app</p>
+                    <h3>Docker Control Panel</h3>
+                    <p>Manages containers, images, volumes, and Compose projects on Linux, and shows the real command behind every button.</p>
+                    <span class="card-more">Read the case study</span>
+                </a>
+                <a class="card" href="/case-studies/mssql-mcp">
+                    <p class="card-kicker">MCP server</p>
+                    <h3>mssql-mcp</h3>
+                    <p>Lets AI query Microsoft SQL Server. By default it refuses a database where its login could change data, and rolls back every query.</p>
+                    <span class="card-more">Read the case study</span>
+                </a>
+                <a class="card" href="/case-studies/shadowdev">
+                    <p class="card-kicker">Developer agent</p>
+                    <h3>ShadowDev</h3>
+                    <p>Connects Jira, code hosts, and chat tools, runs the tests in a sandbox, and opens a pull request as you.</p>
+                    <span class="card-more">Read the case study</span>
                 </a>
             </div>
         </section>
@@ -242,10 +251,11 @@
 
     <footer>
         <span>&copy; 2027 LocalhostOnly.tech. All rights reserved.</span>
-        <nav class="footer-links" aria-label="Services">
+        <nav class="footer-links" aria-label="Services and case studies">
             <a href="/web-app-development">Web app development</a>
             <a href="/api-development">API development</a>
             <a href="/ai-development">AI development</a>
+            <a href="/case-studies">Case studies</a>
         </nav>
     </footer>
 </body>

@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#071014">
+    <meta name="color-scheme" content="dark">
+    <link rel="icon" type="image/svg+xml" href="/logo.svg">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <title>SQLiteMCP Studio: Rust App Case Study | LocalhostOnly.tech</title>
+    <meta name="description" content="How a native Rust desktop app lets you and your AI tools work on the same SQLite database, with sharing and write access set for each file.">
+    <meta name="author" content="Majid Ali">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <link rel="canonical" href="https://localhostonly-tech.vercel.app/case-studies/sqlitemcp-studio">
+    <meta property="og:site_name" content="LocalhostOnly.tech">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://localhostonly-tech.vercel.app/case-studies/sqlitemcp-studio">
+    <meta property="og:locale" content="en_PK">
+    <meta property="og:title" content="SQLiteMCP Studio: Rust App Case Study | LocalhostOnly.tech">
+    <meta property="og:description" content="How a native Rust desktop app lets you and your AI tools work on the same SQLite database, with sharing and write access set for each file.">
+    <meta property="og:image" content="https://localhostonly-tech.vercel.app/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="LocalhostOnly.tech logo: full stack software delivery company">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@graph": [
+                {
+                    "@type": "Article",
+                    "@id": "https://localhostonly-tech.vercel.app/case-studies/sqlitemcp-studio#article",
+                    "headline": "SQLiteMCP Studio: one database for you and your AI tools",
+                    "description": "How a native Rust desktop app lets you and your AI tools work on the same SQLite database, with sharing and write access set for each file.",
+                    "url": "https://localhostonly-tech.vercel.app/case-studies/sqlitemcp-studio",
+                    "mainEntityOfPage": "https://localhostonly-tech.vercel.app/case-studies/sqlitemcp-studio",
+                    "image": "https://localhostonly-tech.vercel.app/og-image.png",
+                    "datePublished": "2027-01-02",
+                    "dateModified": "2027-01-02",
+                    "author": {
+                        "@type": "Person",
+                        "@id": "https://localhostonly-tech.vercel.app/#majid-ali",
+                        "name": "Majid Ali",
+                        "url": "https://majidev.netlify.app/"
+                    },
+                    "publisher": {
+                        "@type": "Organization",
+                        "@id": "https://localhostonly-tech.vercel.app/#organization",
+                        "name": "LocalhostOnly.tech",
+                        "url": "https://localhostonly-tech.vercel.app/"
+                    },
+                    "about": {
+                        "@type": "CreativeWork",
+                        "name": "SQLiteMCP Studio",
+                        "url": "https://github.com/Majid-Ali-Watto/SQLiteMCP-Studio"
+                    }
+                },
+                {
+                    "@type": "BreadcrumbList",
+                    "@id": "https://localhostonly-tech.vercel.app/case-studies/sqlitemcp-studio#breadcrumb",
+                    "itemListElement": [
+                        {
+                            "@type": "ListItem",
+                            "position": 1,
+                            "name": "Home",
+                            "item": "https://localhostonly-tech.vercel.app/"
+                        },
+                        {
+                            "@type": "ListItem",
+                            "position": 2,
+                            "name": "Case studies",
+                            "item": "https://localhostonly-tech.vercel.app/case-studies"
+                        },
+                        {
+                            "@type": "ListItem",
+                            "position": 3,
+                            "name": "SQLiteMCP Studio",
+                            "item": "https://localhostonly-tech.vercel.app/case-studies/sqlitemcp-studio"
+                        }
+                    ]
+                }
+            ]
+        }
+    </script>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <a class="skip-link" href="#top">Skip to content</a>
+    <header>
+        <a class="brand" href="/" aria-label="LocalhostOnly.tech home">
+            <img class="brand-mark" src="/logo.svg" alt="" width="64" height="64">
+            <span>LocalhostOnly.tech</span>
+        </a>
+        <nav aria-label="Primary navigation">
+            <a href="/#services">Services</a>
+            <a href="/#ai-tools">AI tools</a>
+            <a href="/#company">Company</a>
+            <a href="/#founder">Founder</a>
+            <a href="/#process">Process</a>
+            <a class="nav-cta" href="#contact">Book a consult</a>
+        </nav>
+    </header>
+
+    <main id="top">
+        <section class="page-hero">
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+                <a href="/">Home</a>
+                <span aria-hidden="true">/</span>
+                <a href="/case-studies">Case studies</a>
+                <span aria-hidden="true">/</span>
+                <span aria-current="page">SQLiteMCP Studio</span>
+            </nav>
+            <h1>SQLiteMCP Studio: one database for you and your AI tools.</h1>
+            <p class="lead">A desktop SQLite viewer with a built-in MCP server. You browse and edit a database while AI clients query the same live connection, with access you set for each file.</p>
+            <div class="hero-actions">
+                <a class="button" href="https://github.com/Majid-Ali-Watto/SQLiteMCP-Studio" target="_blank" rel="noopener">View the source on GitHub</a>
+            </div>
+        </section>
+
+        <section id="facts">
+            <div class="grid grid-four">
+                <div class="meta-pill">
+                    <span>Built with</span>
+                    <strong>Rust, egui, SQLite</strong>
+                </div>
+                <div class="meta-pill">
+                    <span>Works with</span>
+                    <strong>Claude Code, Claude Desktop, Cursor</strong>
+                </div>
+                <div class="meta-pill">
+                    <span>Standard</span>
+                    <strong>Model Context Protocol</strong>
+                </div>
+                <div class="meta-pill">
+                    <span>Platform</span>
+                    <strong>Debian and Ubuntu Linux</strong>
+                </div>
+            </div>
+            <p class="section-link">Built by our founder, Majid Ali, as his own project. It is not client work.</p>
+        </section>
+
+        <section id="problem" class="band">
+            <div class="split">
+                <div class="about-panel">
+                    <p class="eyebrow">The problem</p>
+                    <h2>It is hard to see what AI is doing in your database.</h2>
+                    <p>With a viewer on one side and an AI connection on the other, it is easy to miss a change. SQLiteMCP Studio puts both in one app, and the grid refreshes when an AI client writes.</p>
+                </div>
+                <div class="about-copy">
+                    <div class="values">
+                        <div class="value">
+                            <strong>Browse and edit</strong>
+                            <span>Sort, search, and page through tables, and edit cells in place.</span>
+                        </div>
+                        <div class="value">
+                            <strong>Write SQL</strong>
+                            <span>An editor with highlighting, completion, history, and saved queries.</span>
+                        </div>
+                        <div class="value">
+                            <strong>Serve AI clients</strong>
+                            <span>A local MCP server lets them list tables, describe them, and run queries.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="decisions">
+            <div class="section-head">
+                <p class="eyebrow">How it works</p>
+                <h2>The decisions that shaped it.</h2>
+            </div>
+            <div class="grid">
+                <article class="card">
+                    <h3>Hidden until you share it</h3>
+                    <p>AI clients can't see a database until you choose to share it.</p>
+                </article>
+                <article class="card">
+                    <h3>Write access is never remembered</h3>
+                    <p>The app remembers which files you shared, but read-write access has to be turned on again after a restart.</p>
+                </article>
+                <article class="card">
+                    <h3>Local and protected</h3>
+                    <p>The MCP server listens only on your own computer and asks for an access token.</p>
+                </article>
+                <article class="card">
+                    <h3>Small and native</h3>
+                    <p>The interface is written in Rust. It uses about 10 MB of memory in the tray, and about 90 MB with the window open.</p>
+                </article>
+                <article class="card">
+                    <h3>Destructive actions ask first</h3>
+                    <p>Dropping a table or deleting all its rows always needs a confirmation.</p>
+                </article>
+                <article class="card">
+                    <h3>Tested as a real app</h3>
+                    <p>On every push, CI starts the app on a virtual display and sends requests to its MCP server.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="lessons" class="band">
+            <div class="section-head">
+                <p class="eyebrow">What to know</p>
+                <h2>Limits, and what this means for your project.</h2>
+            </div>
+            <div class="grid grid-two">
+                <article class="card">
+                    <h3>Known limits</h3>
+                    <p>The ready-made installer is for 64-bit Debian and Ubuntu. There are no macOS or Windows builds yet.</p>
+                </article>
+                <article class="card">
+                    <h3>For your project</h3>
+                    <p>People trust AI features more easily when they can see and control them. In your product, that can mean access set per record, clear switches, and a screen that shows what changed.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="contact-box">
+                <h2>Planning something similar?</h2>
+                <p>Read about our <a href="/ai-development">AI development</a> service, or see the case studies for <a href="/case-studies/mssql-mcp">mssql-mcp</a> and <a href="/case-studies/claude-dock">Claude Dock</a>.</p>
+                <a class="button" href="mailto:majidaliqau@gmail.com">Email Majid Ali</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <span>&copy; 2027 LocalhostOnly.tech. All rights reserved.</span>
+        <nav class="footer-links" aria-label="Services and case studies">
+            <a href="/web-app-development">Web app development</a>
+            <a href="/api-development">API development</a>
+            <a href="/ai-development">AI development</a>
+            <a href="/case-studies">Case studies</a>
+        </nav>
+    </footer>
+</body>
+</html>
