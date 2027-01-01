@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#071014">
+    <meta name="color-scheme" content="dark">
+    <link rel="icon" type="image/svg+xml" href="/logo.svg">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <title>Dockcrate: Docker and CI/CD Case Study | LocalhostOnly.tech</title>
+    <meta name="description" content="How Dockcrate generates a Dockerfile, Compose file, CI/CD pipeline, and deployment config for a new project, with safer defaults, from a CLI or web page.">
+    <meta name="author" content="Majid Ali">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <link rel="canonical" href="https://localhostonly-tech.vercel.app/case-studies/dockcrate">
+    <meta property="og:site_name" content="LocalhostOnly.tech">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://localhostonly-tech.vercel.app/case-studies/dockcrate">
+    <meta property="og:locale" content="en_PK">
+    <meta property="og:title" content="Dockcrate: Docker and CI/CD Case Study | LocalhostOnly.tech">
+    <meta property="og:description" content="How Dockcrate generates a Dockerfile, Compose file, CI/CD pipeline, and deployment config for a new project, with safer defaults, from a CLI or web page.">
+    <meta property="og:image" content="https://localhostonly-tech.vercel.app/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="LocalhostOnly.tech logo: full stack software delivery company">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@graph": [
+                {
+                    "@type": "Article",
+                    "@id": "https://localhostonly-tech.vercel.app/case-studies/dockcrate#article",
+                    "headline": "Dockcrate: deployment files for a new project, with safer defaults",
+                    "description": "How Dockcrate generates a Dockerfile, Compose file, CI/CD pipeline, and deployment config for a new project, with safer defaults, from a CLI or web page.",
+                    "url": "https://localhostonly-tech.vercel.app/case-studies/dockcrate",
+                    "mainEntityOfPage": "https://localhostonly-tech.vercel.app/case-studies/dockcrate",
+                    "image": "https://localhostonly-tech.vercel.app/og-image.png",
+                    "datePublished": "2027-01-02",
+                    "dateModified": "2027-01-02",
+                    "author": {
+                        "@type": "Person",
+                        "@id": "https://localhostonly-tech.vercel.app/#majid-ali",
+                        "name": "Majid Ali",
+                        "url": "https://majidev.netlify.app/"
+                    },
+                    "publisher": {
+                        "@type": "Organization",
+                        "@id": "https://localhostonly-tech.vercel.app/#organization",
+                        "name": "LocalhostOnly.tech",
+                        "url": "https://localhostonly-tech.vercel.app/"
+                    },
+                    "about": {
+                        "@type": "CreativeWork",
+                        "name": "Dockcrate",
+                        "url": "https://dockcrate.vercel.app/"
+                    }
+                },
+                {
+                    "@type": "BreadcrumbList",
+                    "@id": "https://localhostonly-tech.vercel.app/case-studies/dockcrate#breadcrumb",
+                    "itemListElement": [
+                        {
+                            "@type": "ListItem",
+                            "position": 1,
+                            "name": "Home",
+                            "item": "https://localhostonly-tech.vercel.app/"
+                        },
+                        {
+                            "@type": "ListItem",
+                            "position": 2,
+                            "name": "Case studies",
+                            "item": "https://localhostonly-tech.vercel.app/case-studies"
+                        },
+                        {
+                            "@type": "ListItem",
+                            "position": 3,
+                            "name": "Dockcrate",
+                            "item": "https://localhostonly-tech.vercel.app/case-studies/dockcrate"
+                        }
+                    ]
+                }
+            ]
+        }
+    </script>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <a class="skip-link" href="#top">Skip to content</a>
+    <header>
+        <a class="brand" href="/" aria-label="LocalhostOnly.tech home">
+            <img class="brand-mark" src="/logo.svg" alt="" width="64" height="64">
+            <span>LocalhostOnly.tech</span>
+        </a>
+        <nav aria-label="Primary navigation">
+            <a href="/#services">Services</a>
+            <a href="/#ai-tools">AI tools</a>
+            <a href="/#company">Company</a>
+            <a href="/#founder">Founder</a>
+            <a href="/#process">Process</a>
+            <a class="nav-cta" href="#contact">Book a consult</a>
+        </nav>
+    </header>
+
+    <main id="top">
+        <section class="page-hero">
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+                <a href="/">Home</a>
+                <span aria-hidden="true">/</span>
+                <a href="/case-studies">Case studies</a>
+                <span aria-hidden="true">/</span>
+                <span aria-current="page">Dockcrate</span>
+            </nav>
+            <h1>Dockcrate: deployment files for a new project, with safer defaults.</h1>
+            <p class="lead">A tool that generates the Docker, CI/CD, and deployment files a new project needs. You choose the stack and options, preview the files, and download them.</p>
+            <div class="hero-actions">
+                <a class="button" href="https://dockcrate.vercel.app/" target="_blank" rel="noopener">Open Dockcrate</a>
+                <a class="button secondary" href="https://github.com/Majid-Ali-Watto/Dockcrate" target="_blank" rel="noopener">View the source</a>
+            </div>
+        </section>
+
+        <section id="facts">
+            <div class="grid grid-four">
+                <div class="meta-pill">
+                    <span>Built with</span>
+                    <strong>Node.js, Next.js, React</strong>
+                </div>
+                <div class="meta-pill">
+                    <span>Use it from</span>
+                    <strong>Command line or web page</strong>
+                </div>
+                <div class="meta-pill">
+                    <span>Standards</span>
+                    <strong>SBOM, cosign signing, OIDC</strong>
+                </div>
+                <div class="meta-pill">
+                    <span>License</span>
+                    <strong>MIT</strong>
+                </div>
+            </div>
+            <p class="section-link">Built by our founder, Majid Ali, as his own project. It is not client work.</p>
+        </section>
+
+        <section id="problem" class="band">
+            <div class="split">
+                <div class="about-panel">
+                    <p class="eyebrow">The problem</p>
+                    <h2>Every new project repeats the same setup.</h2>
+                    <p>A new app needs a Dockerfile, a Compose file, a CI/CD pipeline, and deployment config. Writing them by hand takes time, and small mistakes can cause security or release problems.</p>
+                </div>
+                <div class="about-copy">
+                    <div class="values">
+                        <div class="value">
+                            <strong>Many stacks</strong>
+                            <span>Node.js, React, Vue, Angular, FastAPI, Django, .NET, Java, Go, Rust, PHP, and Ruby.</span>
+                        </div>
+                        <div class="value">
+                            <strong>Many CI/CD systems</strong>
+                            <span>GitHub Actions, GitLab CI, Gitea, Jenkins, Bitbucket, Azure DevOps, and CircleCI.</span>
+                        </div>
+                        <div class="value">
+                            <strong>Many deployment targets</strong>
+                            <span>Kubernetes, Cloud Run, Amazon ECS, Azure, Fly.io, or your own server over SSH.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="decisions">
+            <div class="section-head">
+                <p class="eyebrow">How it works</p>
+                <h2>The decisions that shaped it.</h2>
+            </div>
+            <div class="grid">
+                <article class="card">
+                    <h3>One generator, two ways to use it</h3>
+                    <p>The command line and the web page share one generator, so there is only one set of rules to maintain.</p>
+                </article>
+                <article class="card">
+                    <h3>Production images don't run as root</h3>
+                    <p>The app runs as a user with few rights, which doesn't own the application code.</p>
+                </article>
+                <article class="card">
+                    <h3>No default passwords</h3>
+                    <p>Each Compose password comes from an environment file, and Compose refuses to start without it.</p>
+                </article>
+                <article class="card">
+                    <h3>Preview first</h3>
+                    <p>The web page shows the files as you change options, and the command line can print them instead of saving them.</p>
+                </article>
+                <article class="card">
+                    <h3>Images are scanned before release</h3>
+                    <p>Pipelines can scan each image with Trivy and stop on high or critical problems, before the image is pushed and signed.</p>
+                </article>
+                <article class="card">
+                    <h3>No stored cloud keys by default</h3>
+                    <p>On GitHub, cloud deployments sign in with short-lived OIDC credentials unless you choose stored keys.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="lessons" class="band">
+            <div class="section-head">
+                <p class="eyebrow">What to know</p>
+                <h2>Limits, and what this means for your project.</h2>
+            </div>
+            <div class="grid grid-two">
+                <article class="card">
+                    <h3>Known limits</h3>
+                    <p>It is made for new projects. It doesn't read or convert the setup of an existing one.</p>
+                </article>
+                <article class="card">
+                    <h3>For your project</h3>
+                    <p>A repeatable setup gives each new service the same safer starting point. The same ideas apply when we set up deployment for a web app or an API.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="contact-box">
+                <h2>Planning something similar?</h2>
+                <p>Read about our <a href="/api-development">API development</a> service, or see the case studies for <a href="/case-studies/docker-control-panel">Docker Control Panel</a> and <a href="/case-studies/mssql-mcp">mssql-mcp</a>.</p>
+                <a class="button" href="mailto:majidaliqau@gmail.com">Email Majid Ali</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <span>&copy; 2027 LocalhostOnly.tech. All rights reserved.</span>
+        <nav class="footer-links" aria-label="Services and case studies">
+            <a href="/web-app-development">Web app development</a>
+            <a href="/api-development">API development</a>
+            <a href="/ai-development">AI development</a>
+            <a href="/case-studies">Case studies</a>
+        </nav>
+    </footer>
+</body>
+</html>

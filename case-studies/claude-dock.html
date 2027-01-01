@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#071014">
+    <meta name="color-scheme" content="dark">
+    <link rel="icon" type="image/svg+xml" href="/logo.svg">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <title>Claude Dock: AI Desktop Case Study | LocalhostOnly.tech</title>
+    <meta name="description" content="How Claude Dock brings Claude Code to the GNOME desktop, with clear approvals, pull request reviews, and visible token use, without storing an API key.">
+    <meta name="author" content="Majid Ali">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <link rel="canonical" href="https://localhostonly-tech.vercel.app/case-studies/claude-dock">
+    <meta property="og:site_name" content="LocalhostOnly.tech">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://localhostonly-tech.vercel.app/case-studies/claude-dock">
+    <meta property="og:locale" content="en_PK">
+    <meta property="og:title" content="Claude Dock: AI Desktop Case Study | LocalhostOnly.tech">
+    <meta property="og:description" content="How Claude Dock brings Claude Code to the GNOME desktop, with clear approvals, pull request reviews, and visible token use, without storing an API key.">
+    <meta property="og:image" content="https://localhostonly-tech.vercel.app/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="LocalhostOnly.tech logo: full stack software delivery company">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@graph": [
+                {
+                    "@type": "Article",
+                    "@id": "https://localhostonly-tech.vercel.app/case-studies/claude-dock#article",
+                    "headline": "Claude Dock: an AI coding assistant in the Linux top bar",
+                    "description": "How Claude Dock brings Claude Code to the GNOME desktop, with clear approvals, pull request reviews, and visible token use, without storing an API key.",
+                    "url": "https://localhostonly-tech.vercel.app/case-studies/claude-dock",
+                    "mainEntityOfPage": "https://localhostonly-tech.vercel.app/case-studies/claude-dock",
+                    "image": "https://localhostonly-tech.vercel.app/og-image.png",
+                    "datePublished": "2027-01-02",
+                    "dateModified": "2027-01-02",
+                    "author": {
+                        "@type": "Person",
+                        "@id": "https://localhostonly-tech.vercel.app/#majid-ali",
+                        "name": "Majid Ali",
+                        "url": "https://majidev.netlify.app/"
+                    },
+                    "publisher": {
+                        "@type": "Organization",
+                        "@id": "https://localhostonly-tech.vercel.app/#organization",
+                        "name": "LocalhostOnly.tech",
+                        "url": "https://localhostonly-tech.vercel.app/"
+                    },
+                    "about": {
+                        "@type": "CreativeWork",
+                        "name": "Claude Dock",
+                        "url": "https://github.com/Majid-Ali-Watto/claude-dock"
+                    }
+                },
+                {
+                    "@type": "BreadcrumbList",
+                    "@id": "https://localhostonly-tech.vercel.app/case-studies/claude-dock#breadcrumb",
+                    "itemListElement": [
+                        {
+                            "@type": "ListItem",
+                            "position": 1,
+                            "name": "Home",
+                            "item": "https://localhostonly-tech.vercel.app/"
+                        },
+                        {
+                            "@type": "ListItem",
+                            "position": 2,
+                            "name": "Case studies",
+                            "item": "https://localhostonly-tech.vercel.app/case-studies"
+                        },
+                        {
+                            "@type": "ListItem",
+                            "position": 3,
+                            "name": "Claude Dock",
+                            "item": "https://localhostonly-tech.vercel.app/case-studies/claude-dock"
+                        }
+                    ]
+                }
+            ]
+        }
+    </script>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <a class="skip-link" href="#top">Skip to content</a>
+    <header>
+        <a class="brand" href="/" aria-label="LocalhostOnly.tech home">
+            <img class="brand-mark" src="/logo.svg" alt="" width="64" height="64">
+            <span>LocalhostOnly.tech</span>
+        </a>
+        <nav aria-label="Primary navigation">
+            <a href="/#services">Services</a>
+            <a href="/#ai-tools">AI tools</a>
+            <a href="/#company">Company</a>
+            <a href="/#founder">Founder</a>
+            <a href="/#process">Process</a>
+            <a class="nav-cta" href="#contact">Book a consult</a>
+        </nav>
+    </header>
+
+    <main id="top">
+        <section class="page-hero">
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+                <a href="/">Home</a>
+                <span aria-hidden="true">/</span>
+                <a href="/case-studies">Case studies</a>
+                <span aria-hidden="true">/</span>
+                <span aria-current="page">Claude Dock</span>
+            </nav>
+            <h1>Claude Dock: an AI coding assistant in the Linux top bar.</h1>
+            <p class="lead">A GNOME extension that opens Claude Code from anywhere on the desktop. You can chat, approve actions, and review pull requests without opening a terminal or an editor.</p>
+            <div class="hero-actions">
+                <a class="button" href="https://github.com/Majid-Ali-Watto/claude-dock" target="_blank" rel="noopener">View the source on GitHub</a>
+            </div>
+        </section>
+
+        <section id="facts">
+            <div class="grid grid-four">
+                <div class="meta-pill">
+                    <span>Built with</span>
+                    <strong>JavaScript, GNOME Shell</strong>
+                </div>
+                <div class="meta-pill">
+                    <span>Works with</span>
+                    <strong>Claude Code, GitHub, VS Code</strong>
+                </div>
+                <div class="meta-pill">
+                    <span>Runs on</span>
+                    <strong>GNOME 45 to 50</strong>
+                </div>
+                <div class="meta-pill">
+                    <span>License</span>
+                    <strong>MIT</strong>
+                </div>
+            </div>
+            <p class="section-link">Built by our founder, Majid Ali, as his own project. It is not client work.</p>
+        </section>
+
+        <section id="problem" class="band">
+            <div class="split">
+                <div class="about-panel">
+                    <p class="eyebrow">The problem</p>
+                    <h2>A capable AI assistant still needs clear controls.</h2>
+                    <p>Claude Code can edit files and run commands. In a small popup, people need to see exactly what it wants to do, what it costs, and which project it is working in.</p>
+                </div>
+                <div class="about-copy">
+                    <div class="values">
+                        <div class="value">
+                            <strong>Chat from the desktop</strong>
+                            <span>Start, search, pin, and continue chats, which are shared with the terminal and VS Code.</span>
+                        </div>
+                        <div class="value">
+                            <strong>Review pull requests</strong>
+                            <span>Paste a GitHub link, or choose two branches, and Claude reviews the changes.</span>
+                        </div>
+                        <div class="value">
+                            <strong>Manage AI tools</strong>
+                            <span>Add and remove MCP servers, plugins, and skills from the same popup.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="decisions">
+            <div class="section-head">
+                <p class="eyebrow">How it works</p>
+                <h2>The decisions that shaped it.</h2>
+            </div>
+            <div class="grid">
+                <article class="card">
+                    <h3>Approvals show everything</h3>
+                    <p>The popup shows the whole command or edit before you allow it, and each approval covers only that action.</p>
+                </article>
+                <article class="card">
+                    <h3>Ask first is the default</h3>
+                    <p>Claude waits for an answer before it takes an action that its permission mode doesn't allow.</p>
+                </article>
+                <article class="card">
+                    <h3>No API key is stored</h3>
+                    <p>It uses the Claude Code sign-in already on your computer, and never keeps a key of its own.</p>
+                </article>
+                <article class="card">
+                    <h3>Token use is visible</h3>
+                    <p>Each reply shows the tokens it used, and the plan limits are always in view.</p>
+                </article>
+                <article class="card">
+                    <h3>A cheaper mode for simple questions</h3>
+                    <p>Quick mode leaves out the tools, so a question uses about 4,000 input tokens instead of about 64,000.</p>
+                </article>
+                <article class="card">
+                    <h3>Errors in plain words</h3>
+                    <p>When something fails, the chat says what happened and what to do next.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="lessons" class="band">
+            <div class="section-head">
+                <p class="eyebrow">What to know</p>
+                <h2>Limits, and what this means for your project.</h2>
+            </div>
+            <div class="grid grid-two">
+                <article class="card">
+                    <h3>Known limits</h3>
+                    <p>It needs the GNOME desktop and a signed-in Claude Code. It trusts the settings of the folder you open, so use it only with projects you trust. It is an independent project, not made or endorsed by Anthropic.</p>
+                </article>
+                <article class="card">
+                    <h3>For your project</h3>
+                    <p>When you add AI to a product, show people what it will do before it acts, ask for approval where it matters, and make the cost visible.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="contact-box">
+                <h2>Planning something similar?</h2>
+                <p>Read about our <a href="/ai-development">AI development</a> service, or see the case studies for <a href="/case-studies/shadowdev">ShadowDev</a> and <a href="/case-studies/sqlitemcp-studio">SQLiteMCP Studio</a>.</p>
+                <a class="button" href="mailto:majidaliqau@gmail.com">Email Majid Ali</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <span>&copy; 2027 LocalhostOnly.tech. All rights reserved.</span>
+        <nav class="footer-links" aria-label="Services and case studies">
+            <a href="/web-app-development">Web app development</a>
+            <a href="/api-development">API development</a>
+            <a href="/ai-development">AI development</a>
+            <a href="/case-studies">Case studies</a>
+        </nav>
+    </footer>
+</body>
+</html>
